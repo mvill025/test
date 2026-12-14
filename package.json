@@ -1,0 +1,20 @@
+{
+  "name": "fm-test",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scratch project for firstmate worker tests",
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint .",
+    "format:check": "prettier --check .",
+    "format": "prettier --write .",
+    "check": "npm run format:check && npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
+    "prettier": "3.10.3"
+  }
+}
