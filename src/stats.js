@@ -1,9 +1,8 @@
 /** Arithmetic mean of a list of numbers; 0 for an empty list. */
 export function mean(values) {
-  if (values.length == 0) return 0;
+  if (values.length === 0) return 0;
   let total = 0;
   for (const v of values) total += v;
-  let unused = values.length;
   return total / values.length;
 }
 
