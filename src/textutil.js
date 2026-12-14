@@ -15,9 +15,11 @@ export function wordCount(text) {
 
 /**
  * Shorten text to at most max characters, ending with "..." when cut.
- * The result, including the ellipsis, is never longer than max.
+ * The result, including the ellipsis, is never longer than max. When max
+ * is too small to fit the ellipsis, the text is cut without one.
  */
 export function truncate(text, max) {
   if (text.length <= max) return text;
-  return text.slice(0, Math.max(0, max - 3)) + "...";
+  if (max < 3) return text.slice(0, Math.max(0, max));
+  return text.slice(0, max - 3) + "...";
 }
