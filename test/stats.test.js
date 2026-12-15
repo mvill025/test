@@ -12,5 +12,6 @@ test("median of numbers", () => {
   assert.equal(median([3, 1, 2]), 2);
   assert.equal(median([1, 2, 3, 4]), 2.5);
   assert.equal(median([4, 1, 3, 2]), 2.5);
+  assert.equal(median([10, 9, 100]), 10);
   assert.equal(median([]), 0);
 });
